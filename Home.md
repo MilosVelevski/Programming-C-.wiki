@@ -1,0 +1,10 @@
+Welcome to the Programming-C- wiki!
+#include <iostream>
+2 using namespace std;
+3
+4 int main  (){
+5
+6 cout << "Hello World"<< endl;
+7
+8 return 0; 
+9 }
